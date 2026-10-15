@@ -11,7 +11,6 @@ Why VORP?
 BPM — out immediately for this use case. It's a per-100-possessions rate stat. A guy who played 3 seasons at +2 BPM looks identical to a guy who played 10 seasons at +2 BPM. Longevity doesn't get rewarded, which matters a lot for evaluating draft picks.
 WS (Win Shares) — cumulative like VORP, so longevity is rewarded. The knock is it's more team-context dependent than VORP.
 VORP — cumulative, context-adjusted, and explicitly measured against a replacement-level player (basically "what you'd get off waivers"). That replacement baseline is exactly the right comparison for a draft pick — the question is whether spending a pick was worth it over just signing a cheap vet.
-VORP is the right call. Your original instinct was good. Some analysts also use WS as a secondary check, which could actually strengthen your project — if your findings hold across both metrics it's more convincing.
 
 6/2/26
 Analytical Approach: From Descriptive to Predictive
